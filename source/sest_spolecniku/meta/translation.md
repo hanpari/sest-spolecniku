@@ -21,6 +21,8 @@
 | Raťafák | Honker |
 | Kočena | Catsheen |
 | Hrdlička | Turtledove |
+| Kopretina | Silly Daisy |
+| Žalud | Stinkhorn |
 
 ---
 
@@ -95,7 +97,7 @@
 | --------- | --------- |
 | lázně U Čtyř cest | The Baths of Four Roads |
 | Červánkové Město | Crimsonfall City |
-| Les roztomilých kulíšků | The Adorable Owlet Woods |
+| Les roztomilých kulíšků | The Adorable Owlkin Woods |
 
 ---
 
