@@ -23,6 +23,8 @@
 | Hrdlička | Turtledove |
 | Kopretina | Silly Daisy |
 | Žalud | Stinkhorn |
+| Lištička | Foxling |
+| (pan) Ještěr | Mr Reptile |
 
 ---
 
@@ -83,9 +85,10 @@
 | --------- | --------- |
 | psovec | Houndling |
 | medvědovec | Bearling |
-| varan | Drakeling |
+| varan mrákotný | Drowsy Drakeling |
 | kulíšek | Owlkin |
 | huriska | houri |
+| Mrkavec stromový | Tree Gawker |
 | monstrum | monster |
 | arcidémon | Archdemon |
 
