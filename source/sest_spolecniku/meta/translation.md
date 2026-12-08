@@ -115,6 +115,7 @@
 | rudý kámen | Crimson Gem |
 | kouzelná cesta | Enchanted Road |
 | vícerozměrný prostor | Multidimensional Space |
+| medicínská berle | Healing Crosier |
 
 ---
 
@@ -124,6 +125,13 @@
 | --------- | --------- |
 | adopce | adoption |
 | dědic | heir |
+| mladý pán | young master |
+| mladá slečna | young lady |
+| ctěný | honored |
+| velectěný | most honored |
+| ctihodná | venerable |
+| velekněz | High Priest |
+
 | dobrovolní eunuchové | voluntary eunuchs |
 | kukaččí mládě | cuckoo chick |
 | devoluce | devolution |
