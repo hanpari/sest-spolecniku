@@ -24,7 +24,7 @@
 | Kopretina | Silly Daisy |
 | Žalud | Stinkhorn |
 | Lištička | Foxling |
-| (pan) Ještěr | Mr Reptile |
+| (pan) Ještěr | Mr Lizard |
 
 ---
 
@@ -35,6 +35,8 @@
 | Velitel | Boss |
 | gubernátorka | Lady Governor |
 | baron | Baron |
+| baron z Mechového kopce | Baron of Mosshill |
+
 | baronka | Baroness |
 | lesapán | Forestmaster |
 | strašlivý lesapán | Fearsome Forestmaster |
@@ -133,7 +135,6 @@
 | velekněz | High Priest |
 
 | dobrovolní eunuchové | voluntary eunuchs |
-| kukaččí mládě | cuckoo chick |
 | devoluce | devolution |
 | odměna pro vítěze | prize for the victor |
 | manželská hádka | marital quarrel |
@@ -143,3 +144,4 @@
 | výchova | upbringing |
 | nástupce | successor |
 | odkaz | legacy |
+| odpočívadlo | waystation |
