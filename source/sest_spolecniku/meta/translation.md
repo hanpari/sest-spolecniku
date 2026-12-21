@@ -55,7 +55,9 @@
 | Czech | English |
 | --------- | --------- |
 | Zlatí | Golds |
+| Zlatonos | Goldbeak |
 | Stříbrní | Silvers |
+| Stříbronos | Silverbeak |
 | občané první kategorie | First-Caste Citizens |
 | občané druhé kategorie | Second-Caste Citizens |
 | nižší občanské kategorie | Lower Castes |
@@ -88,9 +90,10 @@
 | psovec | Houndling |
 | medvědovec | Bearling |
 | varan mrákotný | Drowsy Drakeling |
+| varan | Drakeling |
 | kulíšek | Owlkin |
-| huriska | houri |
-| Mrkavec stromový | Tree Gawker |
+| huriska | Houri |
+| Mrkavec (stromový) | Tree Gawker |
 | monstrum | monster |
 | arcidémon | Archdemon |
 
@@ -113,8 +116,8 @@
 | vnitřní plamen | Inner Flame |
 | psychoaktivní oblek | Psychoactive Suit |
 | psychoaktivní bič | Psychoactive Whip |
-| paměťový krystal | Memory Crystal |
-| rudý kámen | Crimson Gem |
+| paměťový krystal | Memcrystal |
+| rudý kámen | Redstone |
 | kouzelná cesta | Enchanted Road |
 | vícerozměrný prostor | Multidimensional Space |
 | medicínská berle | Healing Crosier |
