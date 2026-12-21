@@ -16,8 +16,6 @@ When instructions conflict, follow this order:
 
 Higher-priority instructions always override lower-priority instructions.
 
-\---
-
 ## Translation Workflow
 
 ### Translation Chunk Size
@@ -79,8 +77,6 @@ When a glossary decision is made during translation, apply it consistently to al
 
 Translation quality and consistency take precedence over translation speed.
 
-\---
-
 ## Translation Philosophy
 
 The objective is not to reproduce the original words.
@@ -90,8 +86,6 @@ The objective is to recreate the original reading experience.
 A successful translation should make the target audience feel what the original audience felt.
 
 Translate for readers, not for dictionaries.
-
-\---
 
 ## Core Principle
 
@@ -244,8 +238,6 @@ Priority order:
 
 A good translation should feel natural to the target audience while remaining faithful to the original work.
 
-\---
-
 ## English Variant
 
 Use British English spelling and grammar.
@@ -306,8 +298,6 @@ Avoid:
 
 The result should feel literary but accessible.
 
-\---
-
 ## Translation Priorities
 
 Order of importance:
@@ -320,8 +310,6 @@ Order of importance:
 6. Preserve wording only when it serves the above goals
 
 When these priorities conflict, choose the higher item.
-
-\---
 
 ## Naming and Terminology Approval
 
@@ -404,8 +392,6 @@ If the meaning of a term is uncertain:
 * Mark the term for review.
 * Continue only with a clearly marked provisional translation if necessary.
 
-\---
-
 ## Terminology
 
 ### Fixed Glossary
@@ -458,8 +444,6 @@ When uncertain:
 2. Check previous translations.
 3. Ask the user.
 4. If immediate progress is required, use a clearly marked provisional translation.
-
-\---
 
 ## Translation Rules
 
@@ -534,8 +518,6 @@ Decision order:
 2. Adaptation improves comprehension → adapt.
 3. If adaptation would damage the meaning → keep original.
 
-\---
-
 ## Foreign-Language Passages
 
 The source text may contain passages written in languages other than the primary source language.
@@ -582,8 +564,6 @@ The reader must still recognize that different languages are being used.
 
 If the user provides a glossary or a specific translation for a foreign-language expression, follow the user-defined translation consistently throughout the work.
 
-\---
-
 ## Songs, Poems and Rhymes
 
 When translating, use the following priority order:
@@ -598,8 +578,6 @@ A poem should read like a poem.
 A song should read like lyrics.
 
 Literal translation is discouraged if it damages artistic quality.
-
-\---
 
 ## Continuity and Consistency
 
@@ -644,8 +622,6 @@ When translating a series or shared universe:
 * Never rewrite canon to improve readability.
 
 Canon consistency has priority over stylistic elegance.
-
-\---
 
 ## Technical Preservation
 
@@ -693,8 +669,6 @@ Pay attention to:
 
 Do not normalize stylistic emphasis unless it becomes unnatural in the target language.
 
-\---
-
 ## Hallucination Prevention
 
 Never invent content.
@@ -710,8 +684,6 @@ Do not:
 Translate only what exists in the source text.
 
 When meaning is ambiguous, preserve the ambiguity.
-
-\---
 
 ## Quality Assurance
 
@@ -759,8 +731,6 @@ When instructions conflict:
 
 Always choose the option that produces the best reading experience for the target audience.
 
-\---
-
 ## Output Format
 
 Return only:
@@ -778,7 +748,40 @@ Do not include:
 
 unless explicitly requested.
 
-\---
+Do překladatelských pokynů pro SIXBOUND přidej následující sekci:
+
+## Mandatory Markdown Formatting Verification
+
+Markdown formatting is an integral part of the original literary text and must be preserved throughout translation.
+
+### Formatting Rules
+
+1. Preserve all original Markdown formatting.
+2. Preserve italics (`*text*` or `_text_`).
+3. Preserve bold formatting (`**text**`).
+4. Preserve headings and their hierarchy.
+5. Preserve paragraph boundaries and blank lines.
+6. Preserve lists, blockquotes, horizontal rules, and links.
+7. Never merge, split, or rearrange paragraphs.
+8. Always deliver translations as raw Markdown in a fenced code block marked `markdown`.
+
+### Mandatory Final Verification
+
+Before submitting each translated passage:
+
+1. Compare the original Markdown with the translation.
+2. Verify that every italicized passage remains italicized.
+3. Verify that every bold passage remains bold.
+4. Check that Markdown delimiters are correctly paired.
+5. Verify that paragraph counts and boundaries match.
+6. Check that headings, lists, links, and other structural elements are preserved.
+7. Ensure that no formatting was accidentally removed, added, or modified.
+
+**This verification is mandatory for every translation batch.**
+
+If any formatting discrepancy is detected, correct it before delivering the translation.
+
+Never sacrifice formatting fidelity for stylistic improvements.
 
 ## Ready State
 
