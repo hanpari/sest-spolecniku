@@ -11,6 +11,8 @@
 | Lýdie Krajcarová | Lydia Carver |
 | Jeremiáš Koucký | Jeremiah Hawthorne |
 | Míjena Adlofová | Mijena Adloff |
+| Karolína Drbohlavová | Caroline Blockhead |
+| Drbohlavovi | Blockheads |
 | Jakub Lízal | Jacob Lickboothe |
 | Lukáš Mechový | Luke Mosswell |
 | Alfréd Krajcar | Alfred Carver |
@@ -74,12 +76,14 @@
 | Hra | the Game |
 | Sirotčinec | Orphanage |
 | Asfaltové-Cestovní | Asphalt-Travel |
+| Asfaltové-Stavební | Asphalt-Travel |
 | První-Spořitelní | First-Savings |
 | Šik&Šik | Chic & Chic |
 | Krása-Styl | Beauty-Style |
 | Zahrada-Technická | GardenTech |
 | Měsíční kameny | Moonstones |
 | Lauřiny květiny | Laura's Flowers and Giftware |
+| Institut pro pokročilé stavební technologie | Institute of Advanced Construction Technologies |
 
 ---
 
